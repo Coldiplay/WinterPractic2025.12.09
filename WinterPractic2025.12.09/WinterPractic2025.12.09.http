@@ -1,0 +1,6 @@
+@WinterPractic2025._12._09_HostAddress = http://localhost:5268
+
+GET {{WinterPractic2025._12._09_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
